@@ -30,7 +30,6 @@ Open index.html with Live Server.
 - Plain HTML, CSS and JavaScript
 
 ## AI tools used
-- Claude: helped with the code
 - Gemini: made the pictures in images/
 
 ## Screenshots

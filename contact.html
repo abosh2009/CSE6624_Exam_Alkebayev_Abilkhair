@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- CSE6624 | Abilkhair Alkebayev | 93 | niche-2 -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - FitClub</title>
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <a class="logo" href="index.html"><img src="images/icon.png" alt="" width="32" height="32">FitClub</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeBtn" type="button">Dark / Light</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="banner">
+      <h1>Contact us</h1>
+      <p>Come to the sports hall or send us a message. A coach answers within one day.</p>
+    </section>
+
+    <div class="two-columns">
+      <section>
+        <h2>Where we are</h2>
+        <p>Sports hall, Satbayev University<br>22 Satbayev St, Almaty</p>
+        <table>
+          <caption>Opening hours</caption>
+          <tr><th>Monday - Friday</th><td>18:00 - 21:00</td></tr>
+          <tr><th>Saturday</th><td>10:00 - 12:00</td></tr>
+          <tr><th>Sunday</th><td>Closed</td></tr>
+        </table>
+        <p>Email: <a href="mailto:fitclub@example.kz">fitclub@example.kz</a><br>
+           Telegram: @fitclub_satbayev (example)</p>
+      </section>
+
+      <section>
+        <h2>Send a message</h2>
+        <form id="contactForm" class="card" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" required aria-describedby="nameError">
+          <p class="error" id="nameError"></p>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" required aria-describedby="emailError">
+          <p class="error" id="emailError"></p>
+
+          <label for="topic">Topic</label>
+          <select id="topic">
+            <option>I want to join</option>
+            <option>Question about classes</option>
+            <option>Other</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" required aria-describedby="messageError"></textarea>
+          <p class="error" id="messageError"></p>
+
+          <button type="submit">Send</button>
+          <p id="formSuccess" class="success" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>FitClub - student gym club, Satbayev University, Almaty</p>
+    <p>CSE6624 | Abilkhair Alkebayev | 93 | niche-2</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

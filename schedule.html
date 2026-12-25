@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!-- CSE6624 | Abilkhair Alkebayev | 93 | niche-2 -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule - FitClub</title>
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <a class="logo" href="index.html"><img src="images/icon.png" alt="" width="32" height="32">FitClub</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="schedule.html" aria-current="page">Schedule</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeBtn" type="button">Dark / Light</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="banner">
+      <h1>Schedule</h1>
+      <p>Nine classes every week. Come 10 minutes early to warm up.</p>
+    </section>
+
+    <section>
+      <h2>This week</h2>
+      <p>Choose a type to see only those classes.</p>
+      <div class="filter">
+        <button type="button" data-type="all" class="active">All</button>
+        <button type="button" data-type="strength">Strength</button>
+        <button type="button" data-type="running">Running</button>
+        <button type="button" data-type="stretching">Stretching</button>
+      </div>
+      <div class="cards">
+        <article class="card class" data-type="strength">
+          <h3>Strength basics</h3>
+          <p>Monday 18:00<br>Sports hall, coach Aruzhan</p>
+          <span class="tag">Strength</span>
+        </article>
+        <article class="card class" data-type="stretching">
+          <h3>Core and abs</h3>
+          <p>Monday 19:30<br>Sports hall, coach Madina</p>
+          <span class="tag">Stretching</span>
+        </article>
+        <article class="card class" data-type="running">
+          <h3>Indoor running</h3>
+          <p>Tuesday 18:30<br>Sports hall, coach Daniyar</p>
+          <span class="tag">Running</span>
+        </article>
+        <article class="card class" data-type="running">
+          <h3>Campus 5 km run</h3>
+          <p>Wednesday 18:30<br>Main gate, coach Daniyar</p>
+          <span class="tag">Running</span>
+        </article>
+        <article class="card class" data-type="strength">
+          <h3>Upper body</h3>
+          <p>Thursday 18:00<br>Sports hall, coach Aruzhan</p>
+          <span class="tag">Strength</span>
+        </article>
+        <article class="card class" data-type="stretching">
+          <h3>Yoga</h3>
+          <p>Thursday 19:30<br>Sports hall, coach Madina</p>
+          <span class="tag">Stretching</span>
+        </article>
+        <article class="card class" data-type="strength">
+          <h3>Deadlift technique</h3>
+          <p>Friday 18:00<br>Sports hall, coach Aruzhan</p>
+          <span class="tag">Strength</span>
+        </article>
+        <article class="card class" data-type="stretching">
+          <h3>Stretching</h3>
+          <p>Friday 19:30<br>Sports hall, coach Madina</p>
+          <span class="tag">Stretching</span>
+        </article>
+        <article class="card class" data-type="running">
+          <h3>Run to Kok-Tobe</h3>
+          <p>Saturday 10:00<br>Main gate, coach Daniyar</p>
+          <span class="tag">Running</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>FitClub - student gym club, Satbayev University, Almaty</p>
+    <p>CSE6624 | Abilkhair Alkebayev | 93 | niche-2</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
